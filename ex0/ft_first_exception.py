@@ -2,12 +2,18 @@
 ========== EXERCISE 0: AGRICULTURAL DATA VALIDATION PIPELINE ==========
 
 --- DESCRIPTION ---
+<<<<<<< HEAD
 Your smart agriculture data pipeline receives temperature readings from
 field sensors.
 Sometimes sensors transmit corrupted data or farmers input invalid values
 through mobile apps.
 Your data validation layer must filter out bad data before it corrupts your
 agricultural analytics.
+=======
+Your smart agriculture data pipeline receives temperature readings from field sensors.
+Sometimes sensors transmit corrupted data or farmers input invalid values through mobile apps.
+Your data validation layer must filter out bad data before it corrupts your agricultural analytics.
+>>>>>>> 21a9d21 (All exercises without docstrings)
 
 --- REQUISITES ---
 Write a function **check_temperature(temp_str)** that:
@@ -29,9 +35,14 @@ Create a **test_temperature_input()** function that demonstrates:
  • print()
 """
 
+<<<<<<< HEAD
 
 def check_temperature(temp_str: str) -> None:
     """Function that checks that the passed temperature value is good
+=======
+def check_temperature(temp_str: str) -> None:
+    """Function that checks that the passed temperature value is good for the plants
+>>>>>>> 21a9d21 (All exercises without docstrings)
     :param temp_str (str): The temperature"""
     print(f"Testing temperature: {temp_str}")
     for i in temp_str:
